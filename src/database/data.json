@@ -47,5 +47,19 @@
     "img": "https://github.com/dcryptoniun/Wind-Tails/assets/85307647/797e032c-42c4-444e-a7f6-4cb5f734b2b9",
     "description": "Wind-Tails, an Open Source application for Tailwind CSS Prebuilt Components. You don't need to go anywhere to search for your required tailwind classes. Find here, a visual representation of the effects of various classes, along with a playground which shows in real-time the effect of tweaking various parameters of the class",
     "ghLink": "https://github.com/dcryptoniun/Wind-Tails"
+  },
+  {
+    "link": "https://yelgoo.github.io/Helfy/plan.html",
+    "title": "Helfy",
+    "img": "https://yelgoo.github.io/Helfy/icon.svg",
+    "description": "A bilingual shopping list and day planner. Practice accessible JavaScript by improving keyboard navigation or handling individual list items. No API key or backend required.",
+    "ghLink": "https://github.com/yelgoo/Helfy"
+  },
+  {
+    "link": "https://trapguard.pages.dev/studio",
+    "title": "TrapGuard",
+    "img": "https://raw.githubusercontent.com/yelgoo/TrapGuard/main/docs/landing.png",
+    "description": "A browser-based incident response simulator with fictional cases in English and German. New contributors can improve drill imports, reset behavior or scenario writing.",
+    "ghLink": "https://github.com/yelgoo/TrapGuard"
   }
 ]
